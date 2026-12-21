@@ -220,7 +220,7 @@ export default function ListsDashboardPage() {
       <div className="max-w-5xl mx-auto">
         <header className="flex items-center justify-between bg-white px-6 py-4 rounded-xl shadow-sm mb-5">
           <div>
-            <h1 className="text-xl font-bold">My Lists</h1>
+            <h1 className="text-xl font-bold"><span className="text-white px-3 py-2 mx-4 bg-blue-600">SIHA</span> My To-Do Lists</h1>
             {userEmail && <p className="text-xs text-gray-500">Signed in as {userEmail}</p>}
           </div>
           <button
@@ -242,7 +242,7 @@ export default function ListsDashboardPage() {
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-12 gap-5 items-start">
             <section className="md:col-span-5 bg-white rounded-xl p-5 shadow-sm">
-              <h2 className="text-base font-bold mb-3.5">Your Lists ({lists.length})</h2>
+              <h2 className="text-base font-bold mb-3.5">Your To-do Lists ({lists.length})</h2>
 
               <form onSubmit={handleCreateList} className="flex gap-2 mb-4">
                 <input
