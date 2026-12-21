@@ -3,6 +3,9 @@
 ### tech stack :
 Nextjs /& supabase
 
+## Hosting :
+vercel & supabase
+
 ## Getting Started locally
 
 First, create a new supabase project
