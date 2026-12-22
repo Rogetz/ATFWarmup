@@ -370,7 +370,7 @@ export default function ListsDashboardPage() {
               ) : (
                 <div>
                   <div className="flex items-center justify-between border-b border-gray-200 pb-3 mb-4">
-                    <h2 className="text-lg font-bold">{activeList.name}</h2>
+                    <h2 className="text-lg  text-white font-bold">{activeList.name}</h2>
                     <span className="text-xs font-semibold text-emerald-700">
                       {openItems.length} open · {doneItems.length} done
                     </span>

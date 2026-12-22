@@ -6,6 +6,8 @@ import { createClient } from '../utils/supabase/client'
 
 
 
+
+
 function LoginForm() {
   const router = useRouter()
   const searchParams = useSearchParams()
@@ -116,6 +118,22 @@ function LoginForm() {
         {isSignUp ? 'Sign up to manage your personal todo list.' : 'Log in to access your todos.'}
       </p>
 
+      {message && (
+        <div
+          style={{
+            marginBottom: '16px',
+            padding: '12px',
+            borderRadius: '8px',
+            backgroundColor: '#ecfdf5',
+            border: '1px solid #a7f3d0',
+            color: '#065f46',
+            fontSize: '14px',
+          }}
+        >
+          {message}
+        </div>
+      )}
+      
       {error && (
         <div
           style={{
@@ -132,21 +150,7 @@ function LoginForm() {
         </div>
       )}
 
-      {message && (
-        <div
-          style={{
-            marginBottom: '16px',
-            padding: '12px',
-            borderRadius: '8px',
-            backgroundColor: '#ecfdf5',
-            border: '1px solid #a7f3d0',
-            color: '#065f46',
-            fontSize: '14px',
-          }}
-        >
-          {message}
-        </div>
-      )}
+
 
       <form onSubmit={handleSubmit} noValidate style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
         <div>
