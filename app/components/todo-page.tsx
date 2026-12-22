@@ -220,7 +220,7 @@ export default function ListsDashboardPage() {
       <div className="max-w-5xl mx-auto">
         <header className="flex items-center justify-between bg-white px-6 py-4 rounded-xl shadow-sm mb-5">
           <div>
-            <h1 className="text-xl font-bold mb-2"><span className="text-white px-3 py-2 mr-4 bg-green-600 rounded-lg">SIHA</span></h1>
+            <h1 className="text-xl font-bold mb-2"><span className="text-white px-3 py-2 mr-4 bg-green-100 rounded-lg">SIHA</span></h1>
             {userEmail && <p className="text-xs text-gray-500">Signed in as {userEmail}</p>}
           </div>
           <button
