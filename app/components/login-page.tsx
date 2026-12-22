@@ -151,6 +151,7 @@ function LoginForm() {
       }}
     >
       <h1 style={{ fontSize: '22px', fontWeight: 700, color: '#111827', margin: '0 0 6px 0' }}>
+        <span className="text-white px-3 py-2 mr-4 bg-green-100 rounded-lg">SIHA</span>
         {getHeading()}
       </h1>
       <p style={{ fontSize: '14px', color: '#6b7280', margin: '0 0 20px 0' }}>
